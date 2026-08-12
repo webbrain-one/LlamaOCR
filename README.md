@@ -1,3 +1,5 @@
+
+
 ![](https://developer-blogs.nvidia.com/wp-content/uploads/2024/10/image1.jpg)
 
 # OCR to Tabular Data with Llama3.2 Vision Model
@@ -29,7 +31,7 @@ This project draws inspiration and insights from:
 2. **Image Preprocessing**: The tool splits the image into overlapping horizontal stripes for better accuracy.
 3. **Text Extraction**: Leverages Llama3.2 Vision Model to process each stripe and extract text.
 4. **Tabular Conversion**: Aggregates and formats the extracted text into a structured table.
-5. **Downloadable Output**: Users can download the table in CSV format for easy integration with ERP systems.
+5. **Downloadable Output**: Users can download the table in `.txt` format for easy integration with ERP systems.
 
 ## Motivation
 During my career as an accountant, I spent countless hours manually processing invoices, reconciling numbers, and ensuring data accuracy in ERP systems. While these tasks were critical, they were also tedious and repetitive. This experience inspired me to create a solution that could automate these processes, enabling accountants to focus on more strategic work. It is truly amazing in the open-source world we live in today that I can have the opportunity to work on this directly to solve for a problem I use to face!
